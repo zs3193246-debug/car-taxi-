@@ -1,0 +1,79 @@
+body{
+	margin: 0;
+	font-family: Arial, Helvetica,sans-serif;
+	background: #f4f6f8;
+}
+.container_b{
+	width: 90%;
+	max-width: 900px;
+	margin: auto;
+}
+
+/*header*/
+.header_b {
+	background: #0d6efd;
+	color: white;
+	padding: 35px 0;
+	text-align: center;
+
+}
+.header_b h1 {
+	margin: 0;
+}
+ /*form section*/
+ .booking-box{
+ 	background: white;
+ 	margin: 40px 0;
+ 	padding: 50px;
+ 	border-radius: 10px;
+ 	box-shadow: 0 0 15px rgba(0, 0, 0, 0.1);
+ }
+
+ .booking-box h2{
+ 	text-align: center;
+ 	color: #0d6efd;
+ 	margin-bottom: 25px;
+ }
+ form{
+ 	display: grid;
+ 	grid-template-columns: 1fr 1fr;
+ 	gap: 20px;
+ }
+
+ form input,
+ form select,
+ form textarea{
+ 	width: 100%;
+ 	padding: 12px;
+ 	border-radius: 6px;
+ 	border: 1px solid #ccc;
+ 	font-size: 15px;
+ }
+ textarea{
+ 	resize: none;
+ 	grid-column: span 2;
+ }
+ .full{
+ 	grid-column: span 2;
+ }
+ button{
+ 	background: #0d6efd;
+ 	color: width;
+ 	border: none;
+ 	padding: 14px;
+ 	font-size: 16px;
+ 	border-radius: 	10px;
+ 	cursor: pointer;
+ }
+ button:hover{
+ 	background: #084298;
+ }
+
+@media(max-width: 600px) {
+	form{
+		grid-template-columns: 1fr;
+	}
+	.full{
+		grid-column: span 1;
+	}
+}

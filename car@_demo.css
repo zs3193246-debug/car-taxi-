@@ -1,0 +1,121 @@
+*{
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	font-family: "segoe UI", sans-serif ;
+}
+
+body {
+	background: #f4f4f4;
+}
+
+/*header*/
+.top-header {
+	background: cyan;
+	padding: 15px;
+}
+
+.container{
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+}
+
+/*Navbar*/
+.navbar{
+	background: #222;
+	text-align: center;
+}
+
+.navbar a{
+	display: inline-block;
+	padding: 15px 20px ;
+	color: white;
+	text-decoration: none;
+}
+
+.navbar a:hover{
+	background: cyan;
+	color: black;
+}
+
+/*hero*/
+.hero{
+	background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+	url('https://www.shutterstock.com/image-photo/cars-row-used-car-sales-600nw-2356848413.jpg');
+	background-size: cover;
+	color: white;
+	padding: 90px 20px;
+	text-align: center;
+}
+
+.hero button{
+	display: inline-block;
+	margin-top: 20px;
+	background: cyen;
+	padding: 12px 30p;
+	color: black;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+/*services*/
+.service{
+	padding: 40px;
+	text-align: center;
+}
+
+.service-grid{
+	display: flex;
+	justify-content: center;
+	gap: 20px;
+	flex-wrap: wrap;
+}
+
+.card{
+	background: white;
+	padding: 45px;
+	width: 450px;
+	box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/*booking*/
+.booking{
+	background: #fff;
+	padding: 40px;
+	text-align: center;
+}
+
+.booking form {
+	max-width: 400px;
+	margin: auto;
+}
+.booking input{
+	width: 100%;
+	padding: 10px;
+	margin:10px 0;
+}
+
+.booking button {
+	width: 100px;
+	padding: 12px;
+	background: cyan;
+	border: none;
+	font-weight: bold;
+}
+
+/*contact*/
+.contact{
+	background: #222;
+	color: white;
+	padding: 30px;
+	text-align: center;
+}
+
+/*footer*/
+footer{
+	background: black;
+	color: #aaa;
+	text-align: center;
+	padding: 10px;
+}
